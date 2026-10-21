@@ -70,6 +70,10 @@ While this lab was being built, the baseline found two holes in the checks: it q
 4. The motor team wants to raise the fast-track limit from 50,000 to 1,00,000. What evidence would you ask for first?
 5. A claimant writes "no one was hurt, but the other driver went to hospital as a precaution". What does the system do, and is that right?
 
+## Running on a cloud platform
+
+The lab runs locally so that anyone can reproduce it. In the book, Surya runs on AWS. The kit's [cloud paths guide](https://github.com/sreepranav-ai-labs/deployed-lab-kit/blob/main/docs/cloud-paths.md) maps each part of this lab to its AWS equivalent (Amazon Bedrock, Textract, Step Functions) and shows how to point the gateway at a hosted model. Those settings are not yet tested with this lab; the m3-aws milestone will build and test the full path.
+
 ## Licences
 
 Code: MIT (`LICENSE`). Documentation and synthetic data: CC BY 4.0. All data is synthetic.
